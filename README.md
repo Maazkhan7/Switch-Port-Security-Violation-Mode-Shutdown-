@@ -408,6 +408,26 @@ Switch(config)# errdisable recovery interval 300
 
 ---
 
+## 📸 Screenshots
+
+**Summary and fa01**
+
+![Summary and fa01](01-summary-and-fa01.png)
+
+**Fa03 and fa02**
+
+![Fa03 and fa02](02-fa03-and-fa02.png)
+
+**Fa02 and fa01**
+
+![Fa02 and fa01](03-fa02-and-fa01.png)
+
+**Running config**
+
+![Running config](04-running-config.png)
+
+---
+
 ## 👤 Author
 
 <div align="center">
